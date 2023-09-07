@@ -1,6 +1,8 @@
+# Configuration
+
 You can configure Blanco using either a YAML file or environment variables. When you have both, configuration from environment variables takes precedence over configuration from the YAML file.
 
-# Environment variables
+## Environment variables
 
 The following table lists the environment variables that Blanco accepts:
 
@@ -38,7 +40,7 @@ Additionally, Blanco expects the following environment variables to be set for e
 
 Make sure `n` is a unique integer for each node, and that you don't skip values of `n`.
 
-# YAML file
+## YAML file
 
 Create an empty directory and create a file named `config.yml` in it, with the following contents:
 
@@ -80,3 +82,17 @@ lavalink:
 # - id: backup
 #   ...
 ```
+
+# Database
+
+We also need to create an empty database file which will be used by the bot to store settings. Open a terminal in a folder of your choosing and run the following command:
+
+```
+# Windows cmd
+type nul > blanco.db
+
+# Linux, macOS, etc.
+touch blanco.db
+```
+
+Then point the bot to the database file path by setting either the `BLANCO_DB_FILE` environment variable or the `bot.database` key in the YAML file.
