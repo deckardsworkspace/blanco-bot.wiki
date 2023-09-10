@@ -51,6 +51,8 @@ If you're enabling this, make sure your chosen hosting solution has a port open 
 
 Make sure that you have a bot token from [Discord](https://discord.com/developers/applications).
 
+It is **strongly recommended** that you enable the Server Members intent, or Blanco might not see anyone else in his voice channel despite you or other people being connected as well. For this reason, you also need to keep your instance small, as Discord requires verification for bots that use this intent past 100 servers.
+
 If you're going to be enabling the web server, make sure to note down the Client ID and Client Secret under the OAuth2 tab as well. Use `https://<BASE_URL>/discordoauth` as the callback URL.
 
 
