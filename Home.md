@@ -15,7 +15,7 @@ Some of these commands can also be invoked using the controls on Blanco's Now Pl
 | `/loop`, `/unloop` | Toggle repeat on/off for the current track. | | ✅ |
 | `/loopall`, `/unloopall` | Toggle repeat on/off for the current queue. | | ✅ |
 | `/pause`, `/unpause` | Pause or unpause the current track. | | ✅ |
-| `/play` | Add an item to the queue. | `query` (required) Search string or URL | |
+| `/play` | Add an item to the queue. | `query` (required) [Search string](https://github.com/jareddantis-bots/blanco-bot/wiki/Track%E2%80%90query-matching) or URL | |
 | `/playlists` | Get a list of your top 25 Spotify playlists that you can choose from for playback. ³ | | ✅ |
 | `/previous`, `/skip` | Play the previous or next track in the queue. | | ✅ |
 | `/queue` | Display the current queue. | | ✅ |
