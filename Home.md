@@ -6,8 +6,6 @@ Below is a list of the commands currently recognized by Blanco.
 
 All of them are slash commands, so you will need to invoke them through Discord's in-app UI. Blanco will not read them if sent as a normal message.
 
-For the same reason, if you are [deploying](#Deployment) Blanco, you don't need to give him any privileged intents 😃
-
 ## Music player commands
 
 Some of these commands can also be invoked using the controls on Blanco's Now Playing card.
