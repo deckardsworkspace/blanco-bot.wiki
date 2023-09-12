@@ -34,7 +34,7 @@ Some of these commands can also be invoked using the controls on Blanco's Now Pl
 
 | Command | Description | Arguments | Owner only |
 | ------- | ----------- | --------- | :--------: |
-| `/announce` | Send an announcement to all guilds that Blanco is a part of. ³ | `message` (required) | ✅ |
+| `/announce` | Send an announcement to all guilds that Blanco is a part of. ⁴ | `message` (required) | ✅ |
 | `/reload` | Reload Blanco's commands. | | ✅ |
 | `/stats` | Display statistics for all Lavalink nodes that Blanco is connected to. | | |
 
