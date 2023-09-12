@@ -1,4 +1,4 @@
-If you're deploying Blanco on a reasonably capable AMD64 or ARM64 host, you may want to do so using the Docker image. Otherwise, you can deploy Blanco straight from the source code.
+If you're deploying Blanco on a reasonably capable x86_64 or ARM64 host, you may want to do so using the Docker image. Otherwise, you can deploy Blanco straight from the source code.
 
 # With Docker
 
