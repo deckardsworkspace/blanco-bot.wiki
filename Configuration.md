@@ -83,6 +83,23 @@ lavalink:
 #   ...
 ```
 
+# Sentry integration
+
+Starting with Release 0.5.0, Blanco can forward warnings and errors to a Sentry project. If you wish to use this integration, define the following in your environment variables:
+
+| Env variable | Description | Type |
+| ------------ | ----------- | ------ |
+| BLANCO_SENTRY_DSN | Sentry data source name (DSN) | URL |
+| BLANCO_SENTRY_ENV | Sentry project environment | String |
+
+Or if you're using a YAML file, add the following section:
+
+```yaml
+sentry:
+  dsn: https://...ingest.sentry.io/...
+  environment: <environment>      # example: production, staging, etc.
+```
+
 # Database
 
 We also need to create an empty database file which will be used by the bot to store settings. Open a terminal in a folder of your choosing and run the following command:
