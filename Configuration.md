@@ -1,5 +1,3 @@
-# Configuration
-
 You can configure Blanco using either a YAML file or environment variables. When you have both, configuration from environment variables takes precedence over configuration from the YAML file.
 
 ## Environment variables
