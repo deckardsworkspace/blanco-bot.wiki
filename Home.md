@@ -20,6 +20,7 @@ Some of these commands can also be invoked using the controls on Blanco's Now Pl
 | `/previous`, `/skip` | Play the previous or next track in the queue. | | ✅ |
 | `/queue` | Display the current queue. | | ✅ |
 | `/remove` | Remove an item from the queue. | `position` (required) Index of the item to remove. See indices using `/queue`. | ✅ |
+| `/search` | Search Spotify's catalog for a track, album, artist⁴, or playlist to play. | |
 | `/shuffle`, `/unshuffle` | Toggle shuffling on/off for the current queue. ³ | | ✅ |
 | `/stop` | Stop the current player, discard the queue, and disconnect from voice. | | ✅ |
 | `/volume` | Set the current player's volume. | `volume` (optional) A number from 0 to 1000. If left blank, Blanco will tell you the current volume. | ✅ |
@@ -29,6 +30,8 @@ Some of these commands can also be invoked using the controls on Blanco's Now Pl
 ² Requires account linking through the bot dashboard ([blanco.dantis.me](https://blanco.dantis.me) for my instance, ask your Blanco instance owner for yours)
 
 ³ Tracks added to the queue after shuffling has been activated will be added normally to the end, in non-shuffled order.
+
+⁴ Chosen artists will have their [top tracks](https://developer.spotify.com/documentation/web-api/reference/get-an-artists-top-tracks) added to Blanco's queue.
 
 ## Debugging commands
 
