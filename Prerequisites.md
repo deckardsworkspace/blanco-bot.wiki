@@ -8,7 +8,7 @@ There are a few things you'll need to prepare to properly deploy Blanco in your 
 
 ## Lavalink instance
 
-You will need a working Lavalink server for your own bot instance to work; there is a list of free servers [here](https://lavalink.darrennathanael.com/).
+You will need a working Lavalink **4.x.x** server for your own bot instance to work. There is a list of free servers [here](https://lavalink.darrennathanael.com/), but you need to check if your chosen server is running Lavalink version 4. Lavalink version 3 will **not** work with Blanco.
 
 You could also choose to run Lavalink along with your bot, but make sure you have enough resources to run both Lavalink and the bot. The CPU doesn't really matter, but absolute minimum memory is 1GB of RAM. This will be enough for a few guilds but you will need more as your bot grows.
 
