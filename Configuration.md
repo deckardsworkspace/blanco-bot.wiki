@@ -11,8 +11,11 @@ The following table lists the environment variables that Blanco uses to configur
 | BLANCO_SPOTIFY_ID | Spotify client ID | String | ✅ |
 | BLANCO_SPOTIFY_SECRET | Spotify client secret | String | ✅ |
 | BLANCO_MATCH_AHEAD | Whether to enable ahead-of-time track matching ¹ | `true` or `false` | |
+| BLANCO_REENQUEUE_PAUSED | Whether to re-enqueue stale paused tracks ² | `true` or `false` | |
 
 ¹ New in Release 0.5.0. When enabled, Blanco will attempt to find a playable Lavalink track for the next track in the queue when a new song starts playing. This lets the next song start playing sooner.
+
+² New in Release 0.5.3. When enabled, Blanco will check if the track being unpaused has been paused for at least X seconds. If true, Blanco will re-enqueue the same track at around the same playback position instead of simply unpausing it. This is a workaround for a bug in Lavalink where the audio server finishes playback prematurely if a paused track is unpaused after a significant amount of time. X is 60 (1 minute) as of Release 0.5.x.
 
 ### Lavalink nodes
 
@@ -96,6 +99,7 @@ bot:
     guild_ids:
       - 123456789012345678
   match_ahead: false
+  reenqueue_paused: false
 sentry: # Optional
   dsn: https://...ingest.sentry.io/...
   environment: <environment>      # example: production, staging, etc.
