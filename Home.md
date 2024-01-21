@@ -20,7 +20,7 @@ Some of these commands can also be invoked using the controls on Blanco's Now Pl
 | `/previous`, `/skip` | Play the previous or next track in the queue. | | ✅ |
 | `/queue` | Display the current queue. | | ✅ |
 | `/remove` | Remove an item from the queue. | `position` (required) Index of the item to remove. See indices using `/queue`. | ✅ |
-| `/search` | Search Spotify's catalog for a track, album, artist⁴, or playlist to play. | `search_type` (required) One of `album`, `artist`, `playlist`, or `track`. `query` (required) A string to search on Spotify. |
+| `/search` | Search Spotify's catalog for a track, album, artist⁴, or playlist to play. | `search_type` (required) One of `album`, `artist`, `playlist`, or `track`. <br><br>`query` (required) A string to search on Spotify. |
 | `/shuffle`, `/unshuffle` | Toggle shuffling on/off for the current queue. ³ | | ✅ |
 | `/stop` | Stop the current player, discard the queue, and disconnect from voice. | | ✅ |
 | `/volume` | Set the current player's volume. | `volume` (optional) A number from 0 to 1000. If left blank, Blanco will tell you the current volume. | ✅ |
